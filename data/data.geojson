@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Marina Beach" },
+      "geometry": { "type": "Point", "coordinates": [80.2837, 13.0542] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Chennai Central" },
+      "geometry": { "type": "Point", "coordinates": [80.2718, 13.0760] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "T Nagar" },
+      "geometry": { "type": "Point", "coordinates": [80.2341, 13.0418] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kapaleeshwarar Temple" },
+      "geometry": { "type": "Point", "coordinates": [80.2699, 13.0337] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Guindy National Park" },
+      "geometry": { "type": "Point", "coordinates": [80.2293, 13.0036] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "IIT Madras" },
+      "geometry": { "type": "Point", "coordinates": [80.2336, 12.9915] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Phoenix Marketcity" },
+      "geometry": { "type": "Point", "coordinates": [80.2168, 12.9914] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Fort St. George" },
+      "geometry": { "type": "Point", "coordinates": [80.2855, 13.0745] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Valluvar Kottam" },
+      "geometry": { "type": "Point", "coordinates": [80.2384, 13.0526] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Besant Nagar Beach" },
+      "geometry": { "type": "Point", "coordinates": [80.2724, 12.9995] }
+    }
+  ]
+}
